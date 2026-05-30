@@ -1,0 +1,22 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "pine_script",
+      "camelcase": "PineScript",
+      "title": "Pine Script",
+      "scope": "source.pine",
+      "file-types": [
+        "pine",
+        "pinescript"
+      ],
+      "injection-regex": "^pine(_script)?$",
+      "class-name": "TreeSitterPineScript"
+    }
+  ],
+  "metadata": {
+    "version": "0.0.1",
+    "license": "MIT",
+    "description": "Basic Pine Script grammar"
+  }
+}

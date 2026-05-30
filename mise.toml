@@ -1,0 +1,7 @@
+[tasks.generate]
+shell = "nu -c"
+description = "mise管理のNode.jsでgenerate grammar"
+run = [
+  "$env.PATH = ($env.PATH | prepend (mise which node | path dirname))",
+  "tree-sitter generate",
+]
